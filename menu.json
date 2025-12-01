@@ -1,0 +1,174 @@
+{
+  "appetizers": [
+    {
+      "id": 1,
+      "name": "Crispy Vegetable Spring Rolls",
+      "price": 8.99,
+      "description": "Fresh vegetables wrapped in crispy pastry, served with sweet chili sauce",
+      "emoji": "🥢",
+      "category": "appetizers",
+      "badge": "Popular"
+    },
+    {
+      "id": 2,
+      "name": "Stuffed Mushrooms",
+      "price": 10.99,
+      "description": "Button mushrooms stuffed with herbs, breadcrumbs, and cheese",
+      "emoji": "🍄",
+      "category": "appetizers",
+      "badge": "Chef's Choice"
+    },
+    {
+      "id": 3,
+      "name": "Avocado Bruschetta",
+      "price": 9.49,
+      "description": "Toasted bread topped with smashed avocado, tomatoes, and basil",
+      "emoji": "🥑",
+      "category": "appetizers"
+    },
+    {
+      "id": 4,
+      "name": "Spinach Artichoke Dip",
+      "price": 11.99,
+      "description": "Creamy dip with fresh spinach and artichokes, served with tortilla chips",
+      "emoji": "🧀",
+      "category": "appetizers"
+    }
+  ],
+  "mains": [
+    {
+      "id": 5,
+      "name": "Mediterranean Quinoa Bowl",
+      "price": 16.99,
+      "description": "Quinoa with roasted vegetables, olives, feta cheese, and tahini dressing",
+      "emoji": "🥗",
+      "category": "mains",
+      "badge": "Healthy"
+    },
+    {
+      "id": 6,
+      "name": "Eggplant Parmesan",
+      "price": 18.99,
+      "description": "Breaded eggplant layers with marinara sauce and melted mozzarella",
+      "emoji": "🍆",
+      "category": "mains",
+      "badge": "Popular"
+    },
+    {
+      "id": 7,
+      "name": "Vegetable Pad Thai",
+      "price": 15.49,
+      "description": "Rice noodles with fresh vegetables, tofu, and traditional Thai sauce",
+      "emoji": "🍜",
+      "category": "mains"
+    },
+    {
+      "id": 8,
+      "name": "Mushroom Risotto",
+      "price": 19.99,
+      "description": "Creamy arborio rice with wild mushrooms and parmesan cheese",
+      "emoji": "🍚",
+      "category": "mains",
+      "badge": "Chef's Choice"
+    },
+    {
+      "id": 9,
+      "name": "Black Bean Burger",
+      "price": 14.99,
+      "description": "House-made black bean patty with avocado, lettuce, and chipotle mayo",
+      "emoji": "🍔",
+      "category": "mains"
+    },
+    {
+      "id": 10,
+      "name": "Vegetable Curry",
+      "price": 17.49,
+      "description": "Mixed vegetables in coconut curry sauce, served with jasmine rice",
+      "emoji": "🍛",
+      "category": "mains",
+      "badge": "Spicy"
+    }
+  ],
+  "desserts": [
+    {
+      "id": 11,
+      "name": "Vegan Chocolate Cake",
+      "price": 7.99,
+      "description": "Rich chocolate cake made without dairy, topped with fresh berries",
+      "emoji": "🍰",
+      "category": "desserts",
+      "badge": "Vegan"
+    },
+    {
+      "id": 12,
+      "name": "Tiramisu",
+      "price": 8.49,
+      "description": "Classic Italian dessert with mascarpone and coffee-soaked ladyfingers",
+      "emoji": "☕",
+      "category": "desserts"
+    },
+    {
+      "id": 13,
+      "name": "Fresh Fruit Tart",
+      "price": 6.99,
+      "description": "Pastry shell filled with vanilla custard and seasonal fresh fruits",
+      "emoji": "🥧",
+      "category": "desserts",
+      "badge": "Seasonal"
+    },
+    {
+      "id": 14,
+      "name": "Coconut Ice Cream",
+      "price": 5.99,
+      "description": "Homemade coconut ice cream with toasted coconut flakes",
+      "emoji": "🍨",
+      "category": "desserts",
+      "badge": "Dairy-Free"
+    }
+  ],
+  "beverages": [
+    {
+      "id": 15,
+      "name": "Fresh Green Smoothie",
+      "price": 6.99,
+      "description": "Spinach, apple, banana, and ginger blended with coconut water",
+      "emoji": "🥤",
+      "category": "beverages",
+      "badge": "Healthy"
+    },
+    {
+      "id": 16,
+      "name": "Herbal Tea Selection",
+      "price": 3.99,
+      "description": "Choose from chamomile, peppermint, or ginger lemon tea",
+      "emoji": "🫖",
+      "category": "beverages"
+    },
+    {
+      "id": 17,
+      "name": "Cold Brew Coffee",
+      "price": 4.49,
+      "description": "Smooth cold brew coffee served over ice with oat milk option",
+      "emoji": "☕",
+      "category": "beverages"
+    },
+    {
+      "id": 18,
+      "name": "Fresh Lemonade",
+      "price": 4.99,
+      "description": "House-made lemonade with fresh lemons and mint",
+      "emoji": "🍋",
+      "category": "beverages",
+      "badge": "Refreshing"
+    },
+    {
+      "id": 19,
+      "name": "Kombucha",
+      "price": 5.49,
+      "description": "Probiotic fermented tea available in ginger or berry flavors",
+      "emoji": "🫧",
+      "category": "beverages",
+      "badge": "Probiotic"
+    }
+  ]
+}
